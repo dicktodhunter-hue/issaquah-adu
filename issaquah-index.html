@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Issaquah ADU Builders | Backyard Cottages & DADUs | Issaquah Highlands & Sammamish Plateau</title>
+<meta name="description" content="Issaquah's premier ADU and backyard cottage builders. Add $250,000+ in property value and earn $2,800–$3,200/month. Specialists in sloped lots and Issaquah Highlands custom DADUs. Free feasibility assessment.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --forest: #1a2e1f;
+  --forest-mid: #2d4a34;
+  --gold: #b8902a;
+  --gold-light: #d4a840;
+  --cream: #f5f2ec;
+  --linen: #ede8e0;
+  --sage: #6b7c6e;
+  --white: #ffffff;
+  --text: #1a2e1f;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+/* NAV */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: rgba(26,46,31,0.97);
+  backdrop-filter: blur(8px);
+  padding: 0 2rem;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 64px;
+  border-bottom: 1px solid rgba(184,144,42,0.3);
+}
+.nav-brand {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px; font-weight: 700;
+  color: var(--cream);
+  letter-spacing: 0.02em;
+}
+.nav-brand span { color: var(--gold-light); }
+.nav-phone {
+  font-size: 15px; font-weight: 600;
+  color: var(--gold-light);
+  text-decoration: none;
+  display: flex; align-items: center; gap: 8px;
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(160deg, var(--forest) 0%, var(--forest-mid) 60%, #3a5a40 100%);
+  display: flex; align-items: center;
+  padding: 100px 2rem 60px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 70% 50%, rgba(184,144,42,0.12) 0%, transparent 60%);
+}
+.hero::after {
+  content: '';
+  position: absolute; bottom: 0; left: 0; right: 0; height: 80px;
+  background: linear-gradient(to bottom, transparent, var(--cream));
+}
+.hero-inner {
+  max-width: 900px; margin: 0 auto;
+  position: relative; z-index: 1;
+}
+.hero-eyebrow {
+  display: inline-block;
+  font-size: 12px; font-weight: 600; letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+  background: rgba(184,144,42,0.15);
+  border: 1px solid rgba(184,144,42,0.4);
+  padding: 6px 16px; border-radius: 100px;
+  margin-bottom: 28px;
+}
+.hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(38px, 6vw, 72px);
+  font-weight: 700; line-height: 1.1;
+  color: var(--cream);
+  margin-bottom: 24px;
+}
+.hero h1 em { color: var(--gold-light); font-style: normal; }
+.hero-sub {
+  font-size: clamp(16px, 2vw, 20px);
+  color: rgba(245,242,236,0.75);
+  line-height: 1.7;
+  max-width: 620px;
+  margin-bottom: 40px;
+}
+.hero-stats {
+  display: flex; gap: 32px; flex-wrap: wrap;
+  margin-bottom: 44px;
+}
+.hero-stat {
+  border-left: 3px solid var(--gold);
+  padding-left: 16px;
+}
+.hero-stat .num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px; font-weight: 700;
+  color: var(--gold-light);
+  display: block;
+}
+.hero-stat .lbl {
+  font-size: 13px; color: rgba(245,242,236,0.65);
+}
+.hero-cta {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: var(--gold);
+  color: var(--forest);
+  padding: 16px 36px;
+  border-radius: 4px;
+  font-size: 16px; font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.2s;
+  letter-spacing: 0.02em;
+}
+.hero-cta:hover { background: var(--gold-light); transform: translateY(-2px); }
+
+/* EQUITY KING SECTION */
+.equity-section {
+  padding: 80px 2rem;
+  background: var(--cream);
+}
+.equity-inner { max-width: 900px; margin: 0 auto; }
+.section-label {
+  font-size: 11px; font-weight: 600; letter-spacing: 0.18em;
+  text-transform: uppercase; color: var(--gold);
+  margin-bottom: 12px;
+}
+.section-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 700; color: var(--forest);
+  margin-bottom: 20px; line-height: 1.15;
+}
+.section-body {
+  font-size: 17px; line-height: 1.8;
+  color: #3a4a3d; max-width: 680px;
+  margin-bottom: 48px;
+}
+
+.equity-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  margin-bottom: 48px;
+}
+.equity-card {
+  background: var(--white);
+  border: 1px solid var(--linen);
+  border-radius: 8px;
+  padding: 28px;
+  position: relative;
+  overflow: hidden;
+}
+.equity-card::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, var(--gold), var(--gold-light));
+}
+.equity-card .card-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 42px; font-weight: 700;
+  color: var(--gold);
+  line-height: 1; margin-bottom: 8px;
+}
+.equity-card .card-label {
+  font-size: 14px; font-weight: 600; color: var(--forest);
+  margin-bottom: 8px;
+}
+.equity-card .card-desc {
+  font-size: 13px; color: var(--sage); line-height: 1.6;
+}
+
+/* SANDWICH SECTION */
+.sandwich-section {
+  background: var(--forest);
+  padding: 80px 2rem;
+  position: relative;
+}
+.sandwich-inner { max-width: 800px; margin: 0 auto; text-align: center; }
+.sandwich-section .section-title { color: var(--cream); }
+.sandwich-section .section-label { color: var(--gold-light); }
+.sandwich-steps {
+  margin: 48px 0;
+  display: flex; flex-direction: column; gap: 0;
+}
+.sandwich-step {
+  display: flex; align-items: center; gap: 20px;
+  padding: 20px 28px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(184,144,42,0.2);
+  text-align: left;
+  transition: background 0.2s;
+}
+.sandwich-step:first-child { border-radius: 8px 8px 0 0; }
+.sandwich-step:last-child { border-radius: 0 0 8px 8px; }
+.sandwich-step + .sandwich-step { border-top: none; }
+.sandwich-step.highlight {
+  background: rgba(184,144,42,0.15);
+  border-color: var(--gold);
+}
+.sandwich-step .step-icon { font-size: 24px; flex-shrink: 0; width: 40px; text-align: center; }
+.sandwich-step .step-text {
+  font-size: 16px; font-weight: 500; color: var(--cream);
+}
+.sandwich-step.highlight .step-text { color: var(--gold-light); font-weight: 700; }
+.sandwich-cta-wrap { margin-top: 40px; }
+
+/* MARKET DATA */
+.market-section {
+  padding: 80px 2rem;
+  background: var(--linen);
+}
+.market-inner { max-width: 900px; margin: 0 auto; }
+.market-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--white);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 20px rgba(26,46,31,0.08);
+  margin-top: 36px;
+}
+.market-table th {
+  background: var(--forest);
+  color: var(--cream);
+  padding: 14px 20px;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.market-table td {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--linen);
+  font-size: 15px;
+  color: var(--text);
+}
+.market-table tr:last-child td { border-bottom: none; }
+.market-table tr:nth-child(even) td { background: #faf8f4; }
+.market-table .highlight-cell { color: var(--gold); font-weight: 700; }
+
+/* PROCESS */
+.process-section {
+  padding: 80px 2rem;
+  background: var(--cream);
+}
+.process-inner { max-width: 900px; margin: 0 auto; }
+.process-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 32px;
+  margin-top: 48px;
+}
+.process-step { text-align: center; }
+.process-step .step-num {
+  width: 56px; height: 56px;
+  border-radius: 50%;
+  background: var(--forest);
+  color: var(--gold-light);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 16px;
+}
+.process-step h3 {
+  font-size: 16px; font-weight: 700;
+  color: var(--forest); margin-bottom: 10px;
+}
+.process-step p { font-size: 14px; color: var(--sage); line-height: 1.6; }
+
+/* CONTACT */
+.contact-section {
+  padding: 80px 2rem;
+  background: var(--forest);
+}
+.contact-inner {
+  max-width: 700px; margin: 0 auto; text-align: center;
+}
+.contact-inner .section-title { color: var(--cream); margin-bottom: 16px; }
+.contact-inner .section-body { color: rgba(245,242,236,0.7); margin: 0 auto 40px; }
+.contact-box {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(184,144,42,0.35);
+  border-radius: 12px;
+  padding: 40px;
+}
+.contact-field {
+  width: 100%; padding: 14px 18px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(184,144,42,0.25);
+  border-radius: 6px;
+  color: var(--cream);
+  font-size: 15px; font-family: 'DM Sans', sans-serif;
+  margin-bottom: 16px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.contact-field:focus { border-color: var(--gold); }
+.contact-field::placeholder { color: rgba(245,242,236,0.4); }
+.contact-submit {
+  width: 100%; padding: 16px;
+  background: var(--gold);
+  color: var(--forest);
+  border: none; border-radius: 6px;
+  font-size: 16px; font-weight: 700;
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+  transition: background 0.2s;
+  letter-spacing: 0.02em;
+}
+.contact-submit:hover { background: var(--gold-light); }
+.contact-phone-row {
+  margin-top: 24px;
+  font-size: 14px; color: rgba(245,242,236,0.55);
+}
+.contact-phone-row a { color: var(--gold-light); text-decoration: none; font-weight: 600; }
+
+/* FOOTER */
+footer {
+  background: #111a13;
+  padding: 32px 2rem;
+  text-align: center;
+  font-size: 13px;
+  color: rgba(245,242,236,0.35);
+  line-height: 1.8;
+}
+footer a { color: rgba(245,242,236,0.45); text-decoration: none; }
+
+@media (max-width: 600px) {
+  .hero-stats { gap: 20px; }
+  .nav-brand { font-size: 16px; }
+  .contact-box { padding: 24px 20px; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand">Issaquah <span>ADU Builders</span></div>
+  <a class="nav-phone" href="tel:+14256290389">📞 (425) 629-0389</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">Issaquah Highlands · Sammamish Plateau · East King County</div>
+    <h1>Your Issaquah Property<br>Is Sitting on <em>Hidden Wealth</em></h1>
+    <p class="hero-sub">New Washington ADU laws unlocked a powerful income strategy for Issaquah homeowners. Add a custom backyard cottage and collect $2,800–$3,200 every month — while adding $250,000+ to your property value.</p>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <span class="num">$3,200</span>
+        <span class="lbl">Avg. Monthly ADU Rent</span>
+      </div>
+      <div class="hero-stat">
+        <span class="num">$250k+</span>
+        <span class="lbl">Added Property Value</span>
+      </div>
+      <div class="hero-stat">
+        <span class="num">2–4 mo</span>
+        <span class="lbl">Typical Build Timeline</span>
+      </div>
+    </div>
+    <a class="hero-cta" href="#contact">Get My Free Feasibility Assessment →</a>
+  </div>
+</section>
+
+<!-- EQUITY KING -->
+<section class="equity-section">
+  <div class="equity-inner">
+    <p class="section-label">The Issaquah Advantage</p>
+    <h2 class="section-title">Issaquah Highlands:<br>The Equity King Strategy</h2>
+    <p class="section-body">Issaquah sits at the heart of Seattle's tech corridor. With median home values above $1.1M and household incomes averaging $154,000, your neighbors are exactly the kind of tenants ADU owners dream about — professionals who pay on time and stay long-term.</p>
+
+    <div class="equity-grid">
+      <div class="equity-card">
+        <div class="card-num">$1.1M+</div>
+        <div class="card-label">Median Home Value</div>
+        <div class="card-desc">Premium market means premium ADU rents and maximum equity upside when you sell.</div>
+      </div>
+      <div class="equity-card">
+        <div class="card-num">$3,200</div>
+        <div class="card-label">Top Monthly ADU Rent</div>
+        <div class="card-desc">High-income tech professionals drive Issaquah rental demand to some of the highest rates in King County.</div>
+      </div>
+      <div class="equity-card">
+        <div class="card-num">$250k</div>
+        <div class="card-label">Value Added to Your Home</div>
+        <div class="card-desc">ADUs in Issaquah add 200–300 per square foot to your home's appraised value — often more in premium neighborhoods.</div>
+      </div>
+      <div class="equity-card">
+        <div class="card-num">HB 1337</div>
+        <div class="card-label">New Law — 2 ADUs Per Lot</div>
+        <div class="card-desc">Washington now requires all cities to allow two ADUs per lot with no owner-occupancy requirement. The doors are wide open.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SANDWICH / CTA MIDDLE -->
+<section class="sandwich-section">
+  <div class="sandwich-inner">
+    <p class="section-label">Your Path to Passive Income</p>
+    <h2 class="section-title">Designed for Issaquah's<br>Unique Terrain</h2>
+    <div class="sandwich-steps">
+      <div class="sandwich-step">
+        <div class="step-icon">🏔️</div>
+        <div class="step-text">Issaquah Highlands: The Equity King Strategy — sloped lots are our specialty</div>
+      </div>
+      <div class="sandwich-step">
+        <div class="step-icon">💼</div>
+        <div class="step-text">High-income tech demand for private, modern rental units</div>
+      </div>
+      <div class="sandwich-step highlight">
+        <div class="step-icon">→</div>
+        <div class="step-text">DESIGN YOUR ISSAQUAH DADU — GET YOUR FREE ASSESSMENT BELOW</div>
+      </div>
+      <div class="sandwich-step">
+        <div class="step-icon">📈</div>
+        <div class="step-text">Add $250,000+ in immediate property value to your home</div>
+      </div>
+      <div class="sandwich-step">
+        <div class="step-icon">🏡</div>
+        <div class="step-text">Exclusive custom designs for sloped lots and smaller footprints</div>
+      </div>
+    </div>
+    <div class="sandwich-cta-wrap">
+      <a class="hero-cta" href="#contact">Start My Issaquah ADU Design →</a>
+    </div>
+  </div>
+</section>
+
+<!-- MARKET DATA TABLE -->
+<section class="market-section">
+  <div class="market-inner">
+    <p class="section-label">Market Data</p>
+    <h2 class="section-title">Why Issaquah Homeowners<br>Are Moving Fast</h2>
+    <table class="market-table">
+      <thead>
+        <tr>
+          <th>Metric</th>
+          <th>Issaquah</th>
+          <th>Why It Matters</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Median Sale Price</td>
+          <td class="highlight-cell">~$1.1M+</td>
+          <td>Premium market, high equity to leverage</td>
+        </tr>
+        <tr>
+          <td>Median Household Income</td>
+          <td class="highlight-cell">~$154,669</td>
+          <td>Tech corridor income = reliable, high-quality tenants</td>
+        </tr>
+        <tr>
+          <td>Average ADU Rent</td>
+          <td class="highlight-cell">$2,800–$3,200/mo</td>
+          <td>Among the highest ADU rents in King County</td>
+        </tr>
+        <tr>
+          <td>Annual Rental Income</td>
+          <td class="highlight-cell">$33,600–$38,400</td>
+          <td>Fully passive once the ADU is built and leased</td>
+        </tr>
+        <tr>
+          <td>Permit Timeline</td>
+          <td class="highlight-cell">2–4 Months</td>
+          <td>Premium pricing more than offsets the wait</td>
+        </tr>
+        <tr>
+          <td>ADUs Allowed Per Lot</td>
+          <td class="highlight-cell">2 (HB 1337)</td>
+          <td>Double your income potential on the same property</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process-section">
+  <div class="process-inner">
+    <p class="section-label">How It Works</p>
+    <h2 class="section-title">From Idea to $3,200/Month<br>in Four Steps</h2>
+    <div class="process-steps">
+      <div class="process-step">
+        <div class="step-num">1</div>
+        <h3>Free Feasibility Assessment</h3>
+        <p>We evaluate your Issaquah lot — including slope, setbacks, and utilities — at no cost.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">2</div>
+        <h3>Custom Design</h3>
+        <p>Our team designs an ADU built for your specific lot — sloped terrain, small footprint, or anything in between.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">3</div>
+        <h3>Permitting & Build</h3>
+        <p>We handle the City of Issaquah permits and construction. Typical timeline: 2–4 months start to finish.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">4</div>
+        <h3>Collect Your Income</h3>
+        <p>Your ADU is leased to a quality tenant. You collect $2,800–$3,200 every month. Fully passive.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="contact-inner">
+    <p class="section-label">Free Assessment</p>
+    <h2 class="section-title">Find Out What Your<br>Issaquah Lot Qualifies For</h2>
+    <p class="section-body">Takes 60 seconds. No obligation. We'll tell you exactly what's possible on your property — and what it could earn you every month.</p>
+    <div class="contact-box">
+      <input class="contact-field" type="text" placeholder="Your Name">
+      <input class="contact-field" type="tel" placeholder="Best Phone Number">
+      <input class="contact-field" type="text" placeholder="Your Issaquah Address">
+      <input class="contact-field" type="text" placeholder="Do you have a slope or hillside lot? (Yes / No / Not Sure)">
+      <button class="contact-submit" onclick="this.textContent='✓ Request Sent — We\'ll Call Within 24 Hours'; this.style.background='#2d4a34'; this.style.color='#f5f2ec';">
+        Get My Free Issaquah ADU Assessment
+      </button>
+      <div class="contact-phone-row">
+        Prefer to call? <a href="tel:+14256290389">(425) 629-0389</a> · We respond within 24 hours
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Issaquah ADU Builders · Serving Issaquah Highlands, Sammamish Plateau & East King County</p>
+  <p style="margin-top:8px;">
+    <a href="#">Privacy Policy</a> &nbsp;·&nbsp;
+    <a href="#">Terms of Service</a> &nbsp;·&nbsp;
+    Powered by Today's Marketing Strategies LLC
+  </p>
+</footer>
+
+</body>
+</html>
